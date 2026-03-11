@@ -31,7 +31,9 @@ export function AttendeeInputForm({ onAdd }: AttendeeInputFormProps) {
           placeholder="이름 입력"
         />
       </label>
-      <button type="submit">명단에 추가</button>
+      <button type="submit">
+        명단에 추가
+      </button>
     </form>
   );
 }

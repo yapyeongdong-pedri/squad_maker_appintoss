@@ -16,6 +16,7 @@ export function QuarterTabs({
       {quarterIds.map((quarterId) => (
         <button
           key={quarterId}
+          type="button"
           role="tab"
           aria-selected={selectedQuarterId === quarterId}
           className={selectedQuarterId === quarterId ? "is-active" : ""}
